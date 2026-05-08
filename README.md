@@ -1,4 +1,1 @@
-O Romeu, porque tens de ser Romeu?
-O que há em um nome?
-Uma rosa exalaria a mesma fragrância
-caso não se chamasse rosa.
+-Romeu..Ah Romeu...Por que és tu Romeu? Renega teu pai e recusa teu nome,mas se não for possível,jura que me ama e não serei mais um Capuleto.Só o teu nome é meu inimigo.Tu és o que és e não um Montague.O que é um Montague? Nem mão,nem pé,nem braço,nem face,nenhuma parte pertencente a um homem..Oh tenha outro nome..o que é um nome? A flor que se chama rosa se lhe dermos outro nome deixa de ter perfume?
